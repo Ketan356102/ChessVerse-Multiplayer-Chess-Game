@@ -19,9 +19,9 @@ Online multiplayer chess game. You can play against your friend or against the c
 
   <p align="center">
     <br />
-    <a href="https://github.com/harshil-270/ChessChamp-Multiplayer-Chess-Game/issues">Report Bug</a>
+    <a href="https://github.com/Ketan356102/ChessVerse-Multiplayer-Chess-Game/issues">Report Bug</a>
     ·
-    <a href="https://github.com/harshil-270/ChessChamp-Multiplayer-Chess-Game/issues">Request Feature</a>
+    <a href="https://github.com/Ketan356102/ChessVerse-Multiplayer-Chess-Game/issues">Request Feature</a>
   </p>
 </p>
 
