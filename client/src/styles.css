@@ -26,21 +26,6 @@ body {
     font-size: 1.9rem;
     font-weight: bold;
 }
-/* Header styling */
-.navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
-    min-height: 60px;
-    padding: 10px;
-}
-
-.navbar > div {
-    display: flex;
-    align-items: center;
-}
-
 .navbar-item-div {
     padding: 0 10px;
     height: 100%;
@@ -48,9 +33,11 @@ body {
     display: flex;
     align-items: center;
 }
-
-.navbar a {
-    text-decoration: none;
+.navbar-item-div:hover {
+    background-color: #51b7ff;
+}
+.navbar-register-button {
+    margin: 10px;
 }
 
 /* Login and register form styling */
@@ -317,4 +304,62 @@ body {
 #match-history-container table {
     margin-bottom: 0;
     text-align: center;
+}
+
+
+@media screen and (max-width: 480px) {
+
+    .title {
+        font-size: 1.2rem;
+    }
+
+    #landing-page-title {
+        font-size: 32px;
+        top: 28%;
+    }
+
+    .login-form,
+    .register-form {
+        width: 95%;
+        padding: 10px;
+    }
+
+    #player-information-opponent,
+    #player-information-you {
+        font-size: 12px;
+    }
+
+    #left-sidebar-wrapper table,
+    #right-sidebar-wrapper table {
+        font-size: 13px;
+    }
+
+    #game-link-container > h6 {
+        font-size: 13px;
+    }
+
+    #copy-button {
+        width: 100%;
+    }
+
+    #moves-table-container {
+        max-height: 200px;
+    }
+
+    #profile-picture-container {
+        width: 150px;
+    }
+
+    #profile-picture-container img {
+        width: 150px;
+        height: 150px;
+    }
+
+    #profile-username-rating {
+        font-size: 16px;
+    }
+
+    #leaderboard-container table {
+        font-size: 12px;
+    }
 }
