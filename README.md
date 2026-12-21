@@ -137,4 +137,4 @@ Project Link: [https://github.com/Ketan356102/ChessVerse-Multiplayer-Chess-Game]
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-[product-screenshot]: images/Screenshot1.PNG
+[product-screenshot]: images/Screenshot1.png
