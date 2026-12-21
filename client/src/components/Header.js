@@ -1,0 +1,67 @@
+import React, { useContext } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
+import  UserContext  from "../Context/UserContext";
+
+const Header = () => {
+    const navigate = useNavigate();
+    const User = useContext(UserContext);
+
+    const handleRegister = () => {
+        navigate('/register');
+    };
+
+    const handleLogin = () => {
+        navigate('/login');
+    };
+
+    const handleLogout = () => {
+        // Remove user data from UserContext and local storage
+        User.setUser({
+            isValid: false,
+            username: undefined,
+            id: undefined,
+            rating: undefined,
+        });
+
+        localStorage.removeItem('token');
+        navigate('/');
+    };
+        return (
+        <nav className='navbar navbar-dark bg-primary'>
+            <div style={{ display: 'flex' }}>
+                <Link to='/'>
+                    <div className='navbar-brand title'>ChessVerse</div>
+                </Link>
+                <Link to='/'>
+                    <div className='navbar-item-div'>Home</div>
+                </Link>
+                {User.user.isValid && (
+                    <Link to={`/u/${User.user.id}`}>
+                        <div className='navbar-item-div'>Profile</div>
+                    </Link>
+                )}
+                <Link to='/g/leaderboard'>
+                    <div className='navbar-item-div'>Leaderboard</div>
+                </Link>
+            </div>
+            <div>
+                {User.user.isValid ? (
+                    <button onClick={handleLogout} className='btn btn-dark'>
+                        Logout
+                    </button>
+                ) : (
+                    <>
+                        <button onClick={handleRegister} className='btn btn-dark navbar-register-button'>
+                            Register
+                        </button>
+                        <button onClick={handleLogin} className='btn btn-dark'>
+                            Login
+                        </button>
+                    </>
+                )}
+            </div>
+        </nav>
+    );
+}
+
+export default Header;
