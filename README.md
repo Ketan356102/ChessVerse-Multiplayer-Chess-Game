@@ -83,7 +83,7 @@ To get a local copy up and running follow these simple example steps.
 
 Fork, then download or clone the repo.
 ```bash
-git clone https://github.com/harshil-270/ChatApp.git
+git clone https://github.com/Ketan356102/ChessVerse-Multiplayer-Chess-Game
 ```
 
 For the **back-end**, go to home folder and install the dependencies once via the terminal.
@@ -130,9 +130,7 @@ Contributions are what make the open source community such an amazing place to b
 <!-- CONTACT -->
 ## Contact
 
-Harshil Tagadiya - [@Harshil Tagadiya](https://www.linkedin.com/in/harshil-tagadiya-442518190/) - harshiltagadiya@gmail.com
-
-Project Link: [https://github.com/harshil-270/ChatApp](https://github.com/harshil-270/ChatApp)
+Project Link: [https://github.com/Ketan356102/ChessVerse-Multiplayer-Chess-Game](https://github.com/Ketan356102/ChessVerse-Multiplayer-Chess-Game)
 
 
 
